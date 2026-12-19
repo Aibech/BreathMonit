@@ -8,7 +8,7 @@
 ## 📝 Ważne Uwagi
 - W celu wyczyszczenia przebiegów czasowych należy wcisnąć przycisk "Wyczyść"
 - aby sprawić by wykres nie przesuwał się i przedstawiał dane punktowe od początku do obecnej chwili, należy przeciągnąć wykres w lewo(przesunąć palcem z lewa na prawo) oraz oddalić wykres.
-- Zasięg działania łączności bezprzewodowej wynosi około 20 kroków/1 pokój  
+- Zasięg działania łączności bezprzewodowej wynosi około 20 kroków/1 pokój(przy zakrytym urządzeniu istnieje szansa że sygnał zostanie niewykryty)  
 - Ustalenie punktu początkowego przy kalibracji wykonuje się przy podłączeniu urządzenia do zasilania. W celu ponownego ustalenia punktu zerowego należy odłączyć i podłączyć urzadzenie
 
 # System Monitorowania Oddechu (Breath Monitoring System)
